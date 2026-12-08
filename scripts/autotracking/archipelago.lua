@@ -65,6 +65,15 @@ function onClear(slot_data)
         -- add snes interface functions here
     end
     Archipelago:SetNotify({string.format("%s_%s_worldTab", Archipelago.PlayerNumber, Archipelago.TeamNumber)})
+    print("Onclear is done")
+    ScriptHost:LoadScript("scripts/autotracking/yaml_rules.lua")
+    if apply_yaml_settings then
+        apply_yaml_settings(slot_data)
+    end
+    if apply_restricted_items_rule then
+        apply_restricted_items_rule(slot_data)
+    end
+    print("Yaml_rules activated")
 end
 
 -- called when an item gets collected
@@ -129,6 +138,7 @@ function onItem(index, item_id, item_name, player_number)
     if PopVersion < "0.20.1" or AutoTracker:GetConnectionState("SNES") == 3 then
         -- add snes interface functions here for local item tracking
     end
+    
 end
 --called when a location gets cleared
 function onLocation(location_id, location_name)
