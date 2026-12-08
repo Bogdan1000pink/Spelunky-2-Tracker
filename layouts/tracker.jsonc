@@ -243,11 +243,26 @@
                   {
                     "type": "group",
                     "header": "Locked / Unlocked Items",
-                    "dock": "middle",
+                    "dock": "middle left",
                     "content": {
                       "type": "layout",
                       "key": "Waddler_Upgrades"
                     }
+                  },
+                  {
+                    "type": "group",
+                    "header": "Goals / Shortcuts",
+                    "dock": "middle left",
+                    "content": [
+                      {
+                        "type": "layout",
+                        "key": "Endgoal"
+                      },
+                      {
+                        "type": "layout",
+                        "key": "Shortcuts"
+                      }
+                    ]
                   },
                   {
                     "type": "group",

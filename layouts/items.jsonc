@@ -59,5 +59,40 @@
                 ]
             }
         ]
+    },
+    "Shortcuts": {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "itemgrid",
+                "item_margin":"0, 0",
+                "v_alignment": "middle",
+                "item_size": 40,
+                "rows": [
+                    ["Rock", "Ssunken", "Sneo"],
+                    ["Sice", "Stemple", "Stide"],
+                    ["Solmec", "Svolcana", "Sjungle"]
+                ]
+            }
+        ] 
+    },
+    "Endgoal": {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "itemgrid",
+                "item_margin": "30, 0",
+                "v_alignment": "center",
+                "h_alignment": "center",
+                "item_size": 60,
+                "rows": [
+                    ["easy"]
+                ]
+            }
+        ]
     }
 }
