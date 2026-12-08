@@ -52,7 +52,83 @@
 			{"img": "images/worlds/CosmicOcean.png","codes": "cosmic_ocean"}
 		]
 	},
-	
+	{
+		"name": "End Goal",
+		"type": "progressive",
+		"loop": false,
+		"allow_disabled": false,
+		"stages": [
+			{"img": "images/Goal/Easy.png","codes": "easy"},
+			{"img": "images/Goal/Hard.png","codes": "hard"},
+			{"img": "images/Goal/Co.png","codes": "cosmic"}
+		]
+	},
+
+	// Shortcuts
+
+	{
+		"name": "Shortcut Jungle",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/JungleWorld.png",
+		"codes": "Sjungle"
+	},
+	{
+		"name": "Shortcut Volcana",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/VolcanaWorld.png",
+		"codes": "Svolcana"
+	},
+	{
+		"name": "Shortcut Olmec",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/OlmecWorld.png",
+		"codes": "Solmec"
+	},
+	{
+		"name": "Shortcut Temple",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/TempleWorld.png",
+		"codes": "Stemple"
+	},
+	{
+		"name": "Shortcut Tide Pool",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/TideWorld.png",
+		"codes": "Stide"
+	},
+	{
+		"name": "Shortcut Ice Cavern",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/IceWorld.png",
+		"codes": "Sice"
+	},
+	{
+		"name": "Shortcut Neo Babylon",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/NeoWorld.png",
+		"codes": "Sneo"
+	},
+	{
+		"name": "Shortcut Sunken City",
+		"type": "toggle",
+		"loop": true,
+		"img": "images/worlds/SunkenWorld.png",
+		"codes": "Ssunken"
+	},
+	{
+		"name": "Rock",
+		"allow_disabled": false,
+		"img": "images/worlds/Rock.png",
+		"codes": "Rock"
+	},
+
 	// Starting Items (Upgrades, S meaning Starting)
 	
 	{
@@ -266,7 +342,7 @@
 		"codes": "Swebgun"
 	},
 
-	// Restricted (R for restricted, Also Waddler items)
+	// Restricted (R for restricted [Locked items used to be restricted, I'm not changing it to Litem], Also Waddler items)
 	
 	{
 		"name": "Alien Compass",
@@ -372,13 +448,6 @@
 		"loop": true,
 		"img": "images/items/Freeze_Ray.png",
 		"codes": "RFreezeRay"
-	},
-	{
-		"name": "Excalibur",
-		"type": "toggle",
-		"loop": true,
-		"img": "images/items/Excalibur.png",
-		"codes": "RExcalibur"
 	},
 	{
 		"name": "Hedjet",
