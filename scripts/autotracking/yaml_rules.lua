@@ -295,9 +295,8 @@ local function apply_end_goal_set(slot_data)
        [2] = "cosmic"
     }
     local selection = tonumber(raw_value)
-    print (raw_value)
     local goal = end_goal[selection]
-    print("Current end goal is", goal)
+    print("Setting End Goal item to", goal)
     local obj = Tracker:FindObjectForCode(goal)
     obj.CurrentStage = selection
     return goal
