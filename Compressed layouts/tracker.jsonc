@@ -1,0 +1,300 @@
+{
+  //sets the trackers layout
+  "tracker_default": {
+    "type": "container",
+    "background": "#030313",
+    "content": {
+      "type": "dock",
+      "content": [
+        {
+          "type": "dock", 
+          "h_aligment": "stretch",
+          "dock": "middle",
+          "content": [
+            {
+              "type": "tabbed",
+              "tabs": [
+                {
+                  "title": "Entire map",
+                  "content": {
+                    "type": "map",
+                    "maps": [
+                      "Entire Map"
+                    ]
+                  }
+                },
+                {
+                  "title": "Dwellings",
+                  "content": {
+                    "type": "map",
+                    "maps": [
+                      "Dwellings"
+                    ]
+                  }
+                },
+                {
+                  "title": "Volcana",
+                  "content": {
+                    "type": "map",
+                    "maps": [
+                      "Volcana"
+                    ]
+                  }
+                },
+                {
+                  "title": "Jungle",
+                  "content": {
+                    "type": "map",
+                    "maps": [
+                      "Jungle"
+                      ]
+                  }
+                },
+                {
+                  "title": "Olmec",
+                  "content": [
+                    {
+                      "type": "map",
+                      "maps": [
+                        "Olmec"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Tide Pool",
+                  "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                      {
+                        "title": "Tide Pool",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Tide Pool"
+                          ]
+                        }
+                      },
+                      {
+                        "title": "Abzu",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                          "Abzu"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "Temple",
+                  "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                      {
+                        "title": "Temple",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Temple"
+                          ]
+                        }
+                      },
+                      {
+                        "title": "Duat",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Duat"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },  
+                {
+                  "title": "Ice Caves",
+                  "content":{
+                    "type": "map",
+                    "maps": [
+                      "Ice Caves"
+                    ]
+                  }
+                },
+                {
+                  "title": "Neo Babylon",
+                  "content": {
+                    "type": "map",
+                    "maps": [
+                      "Neo Babylon"
+                    ]
+                  }
+                },
+                {
+                  "title": "Sunken City",
+                  "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                      {
+                        "title": "Sunken City",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Sunken City"
+                          ]
+                        }
+                      },
+                      {
+                        "title": "Eggplant World",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Eggplant World"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "Items",
+                  "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                      {
+                        "title": "Items 1",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Items 1"
+                          ]
+                        }
+                      },
+                      {
+                        "title": "Items 2",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Items 2"
+                          ]
+                        }
+                      },
+                      {
+                        "title": "Items 3",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Items 3"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "Special Entities",
+                  "content": {
+                    "type": "tabbed",
+                    "tabs": [
+                      {
+                        "title": "NPCs",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Special Entities 1"
+                          ]
+                        }
+                      },
+                      {
+                        "title": "Extra",
+                        "content": {
+                          "type": "map",
+                          "maps": [
+                            "Special Entities 2"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }       
+          ]
+        }, 
+        {
+          "type": "dock",
+          "dock": "bottom",
+          "v_alignment": "stretch",
+          "content": [
+            {
+              "type": "group",
+              "header": "Items / Goal / Shortcuts / Character",
+              "dock": "left",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "type": "group",
+                    "header": "Items",
+                    "dock": "middle",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "Permanent Items",
+                          "content": {
+                            "type": "layout",
+                            "key": "Permanent_Upgrades"
+                          }
+                        },
+                        {
+                          "title": "Locked / Unlocked Items",
+                          "content": {
+                            "type": "layout",
+                            "key": "Waddler_Upgrades"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "type": "group",
+                    "header": "Goals / Shortcuts",
+                    "dock": "middle",
+                    "content": {
+                      "type": "tabbed",
+                      "tabs": [
+                        {
+                          "title": "Goals",
+                          "content": {
+                            "type": "layout",
+                            "key": "Endgoal"
+                          }
+                        },
+                        {
+                          "title": "Shortcuts",
+                          "content": {
+                            "type": "layout",
+                            "key": "Shortcuts"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Unlocked Characters",
+                    "content": {
+                      "type": "layout",
+                      "key": "Unlocked_Characters"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }  
+}
