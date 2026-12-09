@@ -70,9 +70,6 @@ function onClear(slot_data)
     if apply_yaml_settings then
         apply_yaml_settings(slot_data)
     end
-    if apply_restricted_items_rule then
-        apply_restricted_items_rule(slot_data)
-    end
     print("Yaml_rules activated")
 end
 

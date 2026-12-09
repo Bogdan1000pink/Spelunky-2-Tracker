@@ -1,6 +1,6 @@
 # Spelunky2 Poptracker Package
 
-!!DATE OF THE LAST UPDATE!!: 08/12/2026 (dd/mm/year)
+!!DATE OF THE LAST UPDATE!!: 09/12/2026 (dd/mm/year)
 
 This a poptracker AP package for Spelunky2.
 

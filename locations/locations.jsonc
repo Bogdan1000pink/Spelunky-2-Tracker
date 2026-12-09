@@ -1352,7 +1352,7 @@
       {
         "name": "Complete Van Horsing Quest",
         "access_rules": [
-          "[RAlienCompass]"
+          "RAlienCompass"
         ],
         "map_locations": [
           {
@@ -2655,7 +2655,7 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 160,
+            "x": 140,
             "y": 30
           }
         ],
@@ -2668,7 +2668,7 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 270,
+            "x": 240,
             "y": 30
           }
         ],
@@ -2686,7 +2686,7 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 360,
+            "x": 340,
             "y": 30
           }
         ],
@@ -2702,7 +2702,7 @@
           {
             "map": "Items 1",
             "x": 40,
-            "y": 110
+            "y": 200
           }
         ],
         "sections": [
@@ -2716,8 +2716,8 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 160,
-            "y": 110
+            "x": 140,
+            "y": 200
           }
         ],
         "sections": [
@@ -2731,8 +2731,8 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 270,
-            "y": 110
+            "x": 240,
+            "y": 200
           }
         ],
         "sections": [
@@ -2749,8 +2749,8 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 360,
-            "y": 110
+            "x": 340,
+            "y": 200
           }
         ],
         "sections": [
@@ -2772,8 +2772,8 @@
             "map_locations": [
               {
                 "map": "Items 1",
-                "x": 40,
-                "y": 230
+                "x": 240,
+                "y": 110
               }
             ],
             "sections": [
@@ -2792,8 +2792,8 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 160,
-            "y": 230
+            "x": 140,
+            "y": 110
           }
         ],
         "sections": [
@@ -2810,8 +2810,8 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 270,
-            "y": 230
+            "x": 40,
+            "y": 110
           }
         ],
         "sections": [
@@ -2826,8 +2826,8 @@
         "map_locations": [
           {
             "map": "Items 1",
-            "x": 360,
-            "y": 230
+            "x": 340,
+            "y": 110
           }
         ],
         "sections": [
@@ -3229,7 +3229,7 @@
         ]
       },
       {
-        "name": "Blow up a Turkey (Alive or Dead)",
+        "name": "Blow up a Turkey",
         "map_locations": [
           {
             "map": "Items 3",
@@ -3260,6 +3260,135 @@
             "name": "Eggplant Journal Entry"
           }
         ]
+      }
+    ]
+  },
+  // Locations
+  {
+    "name": "Dwe",
+    "sections": [
+      {
+        "name": "Dwe"
+      }
+    ]
+  },
+    {
+    "name": "Jun",
+    "sections": [
+      {
+        "name": "Jun"
+      }
+    ]
+  },
+    {
+    "name": "Vol",
+    "sections": [
+      {
+        "name": "Vol"
+      }
+    ]
+  },
+    {
+    "name": "Olm",
+    "sections": [
+      {
+        "name": "Olm"
+      }
+    ]
+  },
+    {
+    "name": "Tid",
+    "sections": [
+      {
+        "name": "Tid"
+      }
+    ]
+  },
+    {
+    "name": "Abz",
+    "sections": [
+      {
+        "name": "Abz"
+      }
+    ]
+  },
+    {
+    "name": "Tem",
+    "sections": [
+      {
+        "name": "Tem"
+      }
+    ]
+  },
+    {
+    "name": "Cit",
+    "sections": [
+      {
+        "name": "Cit"
+      }
+    ]
+  },
+    {
+    "name": "Dua",
+    "sections": [
+      {
+        "name": "Dua"
+      }
+    ]
+  },
+    {
+    "name": "Ice",
+    "sections": [
+      {
+        "name": "Ice"
+      }
+    ]
+  },
+    {
+    "name": "Neo",
+    "sections": [
+      {
+        "name": "Neo"
+      }
+    ]
+  },
+    {
+    "name": "Tia",
+    "sections": [
+      {
+        "name": "Tia"
+      }
+    ]
+  },
+    {
+    "name": "Sun",
+    "sections": [
+      {
+        "name": "Sun"
+      }
+    ]
+  },
+    {
+    "name": "Egg",
+    "sections": [
+      {
+        "name": "Egg"
+      }
+    ]
+  },
+    {
+    "name": "Hun",
+    "sections": [
+      {
+        "name": "Hun"
+      }
+    ]
+  },
+    {
+    "name": "Cos",
+    "sections": [
+      {
+        "name": "Cos"
       }
     ]
   },

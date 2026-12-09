@@ -2,13 +2,17 @@
 -- first value is the code of the target location and the second is the location name
 -- here are the SM locations as an example: https://github.com/Cyb3RGER/sm_ap_tracker/blob/main/scripts/autotracking/location_mapping.lua
 
-ScriptHost:LoadScript("scripts/autotracking/Spel2LocationCodes.lua")
+ScriptHost:LoadScript("scripts/autotracking/Spel2ItemCodes.lua")
 
 LOCATION_MAPPING = {
     -- People
+    [Spel2AP.locations.people.Ana_Spelunky] = {"@NPCs/Locked doors in shops or Vlad's castle coffin/Ana Journal Entry"},
+    [Spel2AP.locations.people.Margaret_Tunnel] = {"@NPCs/Locked doors in shops or Vlad's castle coffins/Margaret Journal Entry"},
+    [Spel2AP.locations.people.Colin_Northward] = {"@NPCs/Locked doors in shops or Vlad castle coffins/Colin Journal Entry"},
+    [Spel2AP.locations.people.Roffy_D_Sloth] = {"@NPCs/Locked door in shops or Vlad's castle coffins/Roffy Journal Entry"},
     [Spel2AP.locations.people.Alto_Singh] = {"@Dwellings/Coffin 1-4 Bottom near Exit/Alto Journal Entry"},
     [Spel2AP.locations.people.Liz_Mutton] = {"@Jungle/Coffin in Jungle/Liz Journal Entry"},
-    [Spel2AP.locations.people.Nekka_the_Eagle] = {"@Jungle/Black Market Coffin/Nekka Journal Entry"},
+    [Spel2AP.locations.people.Nekka_The_Eagle] = {"@Jungle/Black Market Coffin/Nekka Journal Entry"},
     [Spel2AP.locations.people.LISE_Project] = {"@Volcana/Coffin in Volcana/LISE Journal Entry"},
     [Spel2AP.locations.people.Coco_Von_Diamonds] = {"@Volcana/Coffin in Vlad's Castle/Coco Journal Entry"},
     [Spel2AP.locations.people.Manfred_Tunnel] = {"@Olmec's layer/Coffin Backroom near ankh/Manfred Tunnel Journal Entry"},
@@ -22,6 +26,7 @@ LOCATION_MAPPING = {
     [Spel2AP.locations.people.Dirk_Yamaoka] = {"@Sunken City/Sunken City/Coffin in Dead Golith Frog/Dirk Journal Entry"},
     [Spel2AP.locations.people.Guy_Spelunky] = {"@Neo Babylon/Kill Tiamat and Beat the Game/Guy Spelunky Journal Entry"},
     [Spel2AP.locations.people.Terra_Tunnel] = {"@NPCs/Terra Tunnel/Terra Tunnel Journal Entry"},
+    [Spel2AP.locations.people.Classic_Guy] = {"@Sunken City/Kill Hundun and Beat the Game/Classic Guy Journal Entry"},
     [Spel2AP.locations.people.Hired_Hand] = {"@NPCs/Hired Hand/Hired Hand Journal Entry"},
     [Spel2AP.locations.people.Eggplant_Child] = {"@Ice Caves/Place Eggplant on Altar at top of Level/Eggplant Child Journal Entry"},
     [Spel2AP.locations.people.Shopkeeper] = {"@NPCs/Shopkeeper/Shopkeeper Journal Entry"},
@@ -83,7 +88,7 @@ LOCATION_MAPPING = {
     [Spel2AP.locations.bestiary.Apep] = {"@Temple/Duat/Apep/Apep Journal Entry"},
     [Spel2AP.locations.bestiary.Anubis_II] = {"@Temple/Duat/Anubis II/Anubis II Journal Entry"},
     [Spel2AP.locations.bestiary.Osiris] = {"@Temple/Duat/Osirus/Osirus Journal Entry"},
-    [Spel2AP.locations.bestiary.UFO] = {"@Olmec's layer/UFO/UFO Journal Entry"},
+    [Spel2AP.locations.bestiary.Ufo] = {"@Olmec's layer/UFO/UFO Journal Entry"},
     [Spel2AP.locations.bestiary.Alien] = {"@Olmec's layer/Alien/Alien Journal Entry"},
     [Spel2AP.locations.bestiary.Yeti] = {"@Ice Caves/Yeti/Yeti Journal Entry"},
     [Spel2AP.locations.bestiary.Yeti_King] = {"@Ice Caves/Yeti King in Yeti Cave/Yeti King Journal Entry"},
@@ -133,18 +138,18 @@ LOCATION_MAPPING = {
     [Spel2AP.locations.item.Alien_Compass] = {"@Temple/Complete Van Horsing Quest/Alien Compass Journal Entry"},
     [Spel2AP.locations.item.Parachute] = {"@Items/Parachute/Parachute Journal Entry"},
     [Spel2AP.locations.item.Udjat_Eye] = {"@Dwellings/Udjat Eye/Udjat Eye Journal Entry"},
-    [Spel2AP.locations.item.Kapala] = {"@Items/Sacrifice Enough and Get 18 Favor Points/Kapala Journal Entry"},
+    [Spel2AP.locations.item.Kapala] = {"@Items/Sacrifice to 18 points/Kapala Journal Entry"},
     [Spel2AP.locations.item.Hedjet] = {"@Jungle/Hedjet/Hedjet Journal Entry"},
     [Spel2AP.locations.item.Crown] = {"@Volcana/Crown/Crown Journal Entry"},
     [Spel2AP.locations.item.Eggplant_Crown] = {"@Sunken City/Sunken City/Eggplant World/Eggplant Crown/Eggplant Crown Journal Entry"},
     [Spel2AP.locations.item.True_Crown] = {"@Items/Meet Beg while Cursed/The True Crown Journal Entry"},
     [Spel2AP.locations.item.Ankh] = {"@Olmec's layer/Ankh/Ankh Journal Entry"},
-    [Spel2AP.locations.item.Tablet_of_Destiny] = {"@Items/Tablet Of Destiny/Kill Kingu or Osirus/Tablet Of Destiny Journal Entry"},
+    [Spel2AP.locations.item.Tablet_Of_Destiny] = {"@Items/Tablet Of Destiny/Kill Kingu or Osirus/Tablet Of Destiny Journal Entry"},
     [Spel2AP.locations.item.Skeleton_Key] = {"@Items/Skeleton Key/Skeleton Key Journal Entry"},
-    [Spel2AP.locations.item.Royal_Jelly] = {"@Items/Enough Kali Sacrificies or Queen Bee Drop/Royal Jelly Journal Entry"},
+    [Spel2AP.locations.item.Royal_Jelly] = {"@Items/Kill Queen Bee or Kali Reward/Royal Jelly Journal Entry"},
     [Spel2AP.locations.item.Cape] = {"@Items/Cape/Cape Journal Entry"},
     [Spel2AP.locations.item.Vlads_Cape] = {"@Volcana/Vlad's Cape/Vlad's Cape Journal Entry"},
-    [Spel2AP.locations.item.Jetpack] = {"@Items/Jetpack/Jetpack Journal Entry"},
+    [Spel2AP.locations.item.Jetpack] = {"@Items/Jetpack//Jetpack Journal Entry"}, -- The // means that the section between the / / is empty
     [Spel2AP.locations.item.Telepack] = {"@Items/Telepack/Telepack Journal Entry"},
     [Spel2AP.locations.item.Hoverpack] = {"@Items/Hoverpack/Hoverpack Journal Entry"},
     [Spel2AP.locations.item.Powerpack] = {"@Items/Powerpack/Powerpack Journal Entry"},
@@ -163,7 +168,7 @@ LOCATION_MAPPING = {
     [Spel2AP.locations.item.Plasma_Cannon] = {"@Dwellings/5-1 Inside Mothership or 1-4 Ghist Shop/Plasma Cannon Journal Entry"},
     [Spel2AP.locations.item.Scepter] = {"@Temple/Kill Anubis and take his Weapon/Scepter Journal Entry"},
     [Spel2AP.locations.item.Hou_Yis_Bow] = {"@Items/Hou Yi's Bow/Hou Yi's Bow Journal Entry"},
-    [Spel2AP.locations.item.Arrow_of_Light] = {"@Sunken City/Sunken City/Complete the Sun challenge/Arrow of Light Journal Entry"},
+    [Spel2AP.locations.item.Arrow_Of_Light] = {"@Sunken City/Sunken City/Complete the Sun challenge/Arrow of Light Journal Entry"},
     [Spel2AP.locations.item.Wooden_Shield] = {"@Jungle/Wooden Shield/Wooden Shield Journal Entry"},
     [Spel2AP.locations.item.Metal_Shield] = {"@Items/Metal Shield/Metal Shield Journal Entry"},
     [Spel2AP.locations.item.Idol] = {"@Items/Golden Idol/Golden Idol Journal Entry"},
@@ -171,7 +176,7 @@ LOCATION_MAPPING = {
     [Spel2AP.locations.item.Curse_Pot] = {"@Items/Ghost Vase/Ghost Vase Journal Entry"},
     [Spel2AP.locations.item.Ushabti] = {"@Neo Babylon/6-2 Ushabti in Backroom/Ushabti Journal Entry"},
     [Spel2AP.locations.item.Eggplant] = {"@Items/Eggplant/Eggplant Journal Entry"},
-    [Spel2AP.locations.item.Cooked_Turkey] = {"@Items/Blow up a Turkey (Alive or Dead)/Cooked Turkey Journal Entry"},
+    [Spel2AP.locations.item.Cooked_Turkey] = {"@Items/Blow up a Turkey/Cooked Turkey Journal Entry"},
     [Spel2AP.locations.item.Elixir] = {"@Temple/Temple - Complete the Star Challenge/Elixir Journal Entry"},
     [Spel2AP.locations.item.Four_Leaf_Clover] = {"@Items/Clover/Clover Journal Entry"},
 
@@ -200,4 +205,22 @@ LOCATION_MAPPING = {
     [Spel2AP.locations.trap.Sticky_Trap] = {"@Sunken City/Sunken City/Sticky Trap/Sticky Trap Journal Entry"},
     [Spel2AP.locations.trap.Bone_Drop] = {"@Sunken City/Sunken City/Bone Drop Trap/Bone Drop Journal Entry"},
     [Spel2AP.locations.trap.Egg_Sac] = {"@Sunken City/Sunken City/Egg Sack that Spawn 3 Grubs/Egg Sac Journal Entry"},
+
+    -- Places
+    [Spel2AP.locations.place.Dwelling] = {"@Dwe/Dwe"},
+    [Spel2AP.locations.place.Jungle] = {"@Jun/Jun"},
+    [Spel2AP.locations.place.Volcana] = {"@Vol/Vol"},
+    [Spel2AP.locations.place.Olmecs_Lair] = {"@Olm/Olm"},
+    [Spel2AP.locations.place.Tide_Pool] = {"@Tid/Tid"},
+    [Spel2AP.locations.place.Abzu] = {"@Abz/Abz"},
+    [Spel2AP.locations.place.Temple] = {"@Tem/Tem"},
+    [Spel2AP.locations.place.City_Of_Gold] = {"@Cit/Cit"},
+    [Spel2AP.locations.place.Duat] = {"@Dua/Dua"},
+    [Spel2AP.locations.place.Ice_Caves] = {"@Ice/Ice"},
+    [Spel2AP.locations.place.Neo_Babylon] = {"@Neo/Neo"},
+    [Spel2AP.locations.place.Tiamats_Throne] = {"@Tia/Tia"},
+    [Spel2AP.locations.place.Sunken_City] = {"@Sun/Sun"},
+    [Spel2AP.locations.place.Eggplant_World] = {"@Egg/Egg"},
+    [Spel2AP.locations.place.Hunduns_Hideaway] = {"@Hun/Hun"},
+    [Spel2AP.locations.place.Cosmic_Ocean] = {"@Cos/Cos"},
 }
